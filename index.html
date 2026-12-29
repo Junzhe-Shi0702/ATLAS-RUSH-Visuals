@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080f12">
+  <title>ATLAS RUSH · 一张星图折成的世界</title>
+  <meta name="description" content="跟一艘引航艇穿过西城，从星图到球壳。kanone《ATLAS RUSH》同人 BGA 的 56 幅分镜、无声片段、互动航迹与制作手记。">
+  <meta property="og:title" content="ATLAS RUSH · 一张星图折成的世界">
+  <meta property="og:description" content="一次穿城为什么要重建一条街？跟着一艘小艇，从第一道闸飞到球壳外。">
+  <meta property="og:image" content="https://junzhe-shi0702.github.io/ATLAS-RUSH-Visuals/plates/2555.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="ark.css">
+  <link rel="preload" href="plates/2555.webp" as="image">
+  <script defer src="nav.js"></script>
+  <script defer src="frames.js"></script>
+  <script defer src="flight.js"></script>
+  <script defer src="ark.js"></script>
+</head>
+<body>
+<a class="skip" href="#atlas">跳到分镜</a>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+<symbol id="ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+</svg>
+<header class="mast"><div class="wrap mastline">
+  <a class="ident" href="./" aria-label="Solar Ark 首页"><img src="mark.svg" width="38" height="38" alt="">SOLAR ARK</a>
+  <nav aria-label="站内导航">
+    <a href="#atlas">全曲分镜</a><a href="#passage">西城试飞</a><a href="#layers">画面对照</a><a href="notes.html">制作手记</a><a href="review.html">审片心得</a>
+  </nav>
+  <a class="out" href="https://github.com/Junzhe-Shi0702/ATLAS-RUSH-Visuals">GitHub <svg><use href="#ext"/></svg></a>
+  <button class="mobile" aria-expanded="false" aria-label="展开导航">目录 <span></span></button>
+</div></header>
+<main>
+<section class="hero" aria-labelledby="title">
+  <div class="vista"><img id="heroPic" fetchpriority="high" src="plates/2555.webp" alt="青色尾迹掠过弯曲的吸积盘" width="1920" height="1080"></div>
+  <div class="wrap heroBody">
+    <div class="heroText">
+      <div class="eyebrow"><i></i> RHYTHM GAME VISUALS <b>/</b> KANONE</div>
+      <h1 id="title"><img src="stack.svg" width="667" height="229" alt="ATLAS RUSH"></h1>
+      <p class="tagline">一张星图折成的世界</p>
+      <div class="actions">
+        <button class="primary" id="watch"><svg><use href="#play"/></svg>看无声片段</button>
+        <a class="textlink" href="notes.html">读制作手记 <svg><use href="#ext"/></svg></a>
+      </div>
+    </div>
+    <div class="heroFoot">
+      <div class="take" aria-live="polite"><span id="sceneTime">00:42.58</span><i></i><span id="sceneName">横越黑影</span></div>
+      <div class="chooser" role="group" aria-label="选择封面和片段">
+        <button data-hero="eclipse" aria-pressed="true" aria-label="横越黑影"><img src="plates/2555.webp" width="96" height="54" alt=""></button>
+        <button data-hero="gate" aria-pressed="false" aria-label="第一扇门"><img src="plates/84.webp" width="96" height="54" alt=""></button>
+        <button data-hero="city" aria-pressed="false" aria-label="穿过西城"><img src="plates/5338.webp" width="96" height="54" alt=""></button>
+        <button data-hero="flank" aria-pressed="false" aria-label="装配廊反弯"><img src="plates/6166.webp" width="96" height="54" alt=""></button>
+        <button data-hero="shaft" aria-pressed="false" aria-label="从 O 进入"><img src="plates/6859.webp" width="96" height="54" alt=""></button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="wrap unit" id="atlas" aria-labelledby="aTitle">
+  <div class="ruler"><span>01</span> SEQUENCE INDEX <i></i><span>02:21.73 &nbsp; / &nbsp; 60 FPS</span></div>
+  <div class="sectionHead"><h2 id="aTitle">全曲分镜</h2><button class="outline" id="openGrid"><svg><use href="#grid"/></svg>总览 56 幅</button></div>
+  <div class="viewer">
+    <button id="enlarge" aria-label="放大当前分镜"><img id="frame" loading="lazy" width="1280" height="720" src="plates/84.webp" alt="正面进入第一道星门"><span><svg><use href="#expand"/></svg></span></button>
+    <div class="commentary">
+      <div class="number"><span id="num">01</span> / 56</div>
+      <div id="movement" aria-live="polite"><h3 id="scene">第一扇门</h3>
+        <div class="time" id="span">00:00.00 – 00:02.97</div>
+        <p id="caption">片名横跨两扇滑门。锁爪退开，字缝才露出后面那圈白光。</p></div>
+      <div class="stepper">
+        <button class="disc reverse" data-go="-1" aria-label="上一幅"><svg><use href="#arrow"/></svg></button>
+        <button class="disc" data-go="1" aria-label="下一幅"><svg><use href="#arrow"/></svg></button>
+        <button class="cliplink" id="playScene"><svg><use href="#play"/></svg>看片段</button>
+      </div>
+    </div>
+  </div>
+  <div id="reel" class="reel" aria-label="分镜缩略图" role="group"></div>
+  <div class="scrubline"><output id="tc">00:01.40</output><input type="range" id="seek" min="0" max="55" value="0" step="1" aria-label="切换分镜"><output>02:21.73</output></div>
+  <noscript><p>可直接阅读有图的<a href="notes.html">完整手记</a>。分镜切换和航迹同步需要启用 JavaScript。</p></noscript>
+</section>
+<div class="band">
+<section class="wrap unit" id="passage" aria-labelledby="pTitle">
+  <div class="ruler"><span>02</span> FLIGHT PATH <i></i><span>01:27.60 – 01:31.43</span></div>
+  <div class="intro"><h2 id="pTitle">小艇要拐进一条街</h2><p>弯道太窄时，小艇只能反复修正朝向。最后我们退开两排楼，把两座连廊架高，让镜头和艇各走一条弧线。拖动画格，看它们如何先后入弯。</p></div>
+  <div class="duo">
+    <div class="trial"><video id="run" width="1280" height="720" muted playsinline preload="none" poster="plates/5338.webp" src="shots/city.mp4" aria-label="西城穿行，无声，230 帧"></video>
+      <button class="videoAction" id="toggle" aria-label="播放西城试飞"><span><svg><use href="#play"/></svg></span></button></div>
+    <figure class="chart"><figcaption><span>飞行道俯视图</span><span class="legend"><em>引航艇</em><em>摄影机</em></span></figcaption>
+    <svg id="plan" viewBox="0 0 720 305" role="img" aria-label="按三维场景的街道中线、房屋退界和双航迹绘制的俯视图"></svg>
+    <div class="mapKey"><span>母舰</span><i></i><span>西城</span><i></i><span>球壳</span></div></figure>
+  </div>
+  <div class="scrubline control">
+    <button data-step="-1" class="reverse" aria-label="上一个画格"><svg><use href="#arrow"/></svg></button><output id="frameNum">F5338</output>
+    <input id="flightTime" type="range" min="0" max="229" value="82" step="1" aria-label="沿航迹逐帧查看">
+    <output id="realTime">01:28.97</output><button data-step="1" aria-label="下一个画格"><svg><use href="#arrow"/></svg></button>
+  </div>
+  <div class="stops" role="group" aria-label="航迹标记">
+    <button data-landmark="5275"><img loading="lazy" src="plates/5275.webp" width="112" height="63" alt=""><span>转入弯道<small>F5275</small></span></button>
+    <button data-landmark="5338"><img loading="lazy" src="plates/5338.webp" width="112" height="63" alt=""><span>两座连廊<small>F5338</small></span></button>
+    <button data-landmark="5416"><img loading="lazy" src="plates/5416.webp" width="112" height="63" alt=""><span>观景平台<small>F5416</small></span></button>
+    <button data-landmark="5485"><img loading="lazy" src="plates/5485.webp" width="112" height="63" alt=""><span>接回球壳<small>F5485</small></span></button>
+  </div>
+  <div class="measure">
+    <div><h3>同一条街，两次试飞</h3><p>窗框从眼前掠过的快慢，也会让人感到镜头忽停忽走。重新排过街区后，画面运动量的峰值从 <strong>43.84</strong> 降到 <strong>20.68</strong> 像素每帧。</p><a href="review.html#street" class="textlink">看测量方法 <svg><use href="#ext"/></svg></a></div>
+    <figure class="plot"><figcaption><span>屏幕运动量 <small>px / 帧</small></span><span class="legend"><em>终剪 <b id="speedL">—</b></em><em>试飞 <b id="speedK">—</b></em></span></figcaption>
+      <svg id="graph" viewBox="0 0 720 186" role="img" aria-label="试飞与终剪的逐帧光流比较，同一画格由竖线标记"></svg>
+    </figure>
+  </div>
+</section></div>
+<section class="wrap unit" id="layers" aria-labelledby="lTitle">
+  <div class="ruler"><span>03</span> SIDE BY SIDE <i></i><span>1280 × 720</span></div>
+  <div class="sectionHead"><h2 id="lTitle">把同一帧拆开看</h2></div>
+  <div class="compare">
+    <div class="slider" id="wipe">
+      <img id="sideB" src="plates/street-b.webp" loading="lazy" width="1280" height="720" alt="重排住宅街后">
+      <img id="sideA" src="plates/street-a.webp" loading="lazy" width="1280" height="720" alt="重排住宅街前">
+      <span id="leftLabel">前一版</span><span id="rightLabel">终剪</span>
+      <i aria-hidden="true"><b>‹　›</b></i>
+      <input id="split" type="range" min="0" max="100" value="50" aria-label="左右拖动，改变对照分界线">
+    </div>
+    <div class="trials">
+      <div id="swap" role="group" aria-label="选择画面对照">
+        <button data-compare="street" aria-pressed="true"><span>01:28.97</span>给街角留出转弯半径</button>
+        <button data-compare="map" aria-pressed="false"><span>00:06.03</span>星图页缘的折射</button>
+        <button data-compare="gate" aria-pressed="false"><span>01:18.35</span>穿闸前的光轨</button>
+        <button data-compare="harbor" aria-pressed="false"><span>01:27.32</span>喷口上的读数</button>
+      </div>
+      <p id="tech" aria-live="polite">看近处的窗带和街道尽头。两张图在原片中占同一个时刻，艇、摄影机和住宅位置都变了。</p>
+    </div>
+  </div>
+</section>
+<section class="closing" id="reading"><div class="wrap">
+  <div class="ruler"><span>04</span> JOURNAL <i></i><span>09L</span></div>
+  <h2>等最后一扇门合上</h2>
+  <p>开头那两页星图，还认得出来吗？</p>
+  <div class="actions"><a href="notes.html" class="primary">制作手记 <svg><use href="#arrow"/></svg></a><a class="textlink" href="review.html">审片心得 <svg><use href="#ext"/></svg></a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><img src="wordmark.svg" alt="ATLAS RUSH" width="220" height="19">
+  <p>楽曲　kanone<br>企画・監修　AkioSorasaki 空崎哲緒<br>映像制作　GPT-6.3 Astra</p>
+  <p>非官方同人影像<br>本站仅展示原创画面与无声节选<br><a href="https://github.com/Junzhe-Shi0702/ATLAS-RUSH-Visuals">GitHub ↗</a></p>
+  <a href="#title" class="top">回顶部 ↑</a>
+</div></footer>
+<dialog id="theater" aria-label="无声片段与分镜放大"><div class="screenLine"><span id="detailTitle"></span><button class="exit" data-close aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+  <video id="replay" playsinline controls muted hidden></video><img id="still" alt="" hidden>
+  <div class="screenLine"><span id="detailTime"></span><div id="modSteps"><button class="reverse" data-go="-1" aria-label="上一幅"><svg><use href="#arrow"/></svg></button><button data-go="1" aria-label="下一幅"><svg><use href="#arrow"/></svg></button></div></div>
+</dialog>
+<dialog id="contact" aria-label="56 幅分镜总览"><div class="screenLine"><span>全曲分镜　/　56</span><button class="exit" data-close aria-label="关闭"><svg><use href="#close"/></svg></button></div><div id="thumbnails"></div></dialog>
+</body>
+</html>
